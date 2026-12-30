@@ -82,7 +82,7 @@ p { text-wrap: pretty; }
   .intro__photo img { object-position: 50% 62%; }
   .hero { grid-area: 1 / 1; min-height: 100vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 140px 0 clamp(40px, 7vh, 84px) var(--edge); position: relative; z-index: 1; }
   .hero h1 { white-space: nowrap; }
-  .about { grid-area: 2 / 1; padding: 14vh 24px 12vh var(--edge); }
+  .about { grid-area: 2 / 1; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 0 24px var(--top) var(--edge); }
 }
 
 /* The gym */
